@@ -1,0 +1,16 @@
+[project]
+name = "irys-blackboard-doctor"
+version = "0.1.0"
+description = "Deterministic diagnostics, cross-reference graph linker, and sign-preserving numeric ledger for Irys Stateful Swarms blackboards."
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+irys-doctor = "irys_doctor.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,123 @@
+{
+  "tasks_evaluated": 5,
+  "total_entries_audited": 4430,
+  "total_supports_edges_added": 504,
+  "total_contradicts_edges_added": 1002,
+  "total_ledger_records_protected": 1027,
+  "total_negative_records_protected": 75,
+  "total_array_records_protected": 8,
+  "estimated_linked_entries_after": 485,
+  "tasks": [
+    {
+      "task": "compare-credit-agreement-to-commitment-letter",
+      "task_verb": "compare",
+      "entries": 2400,
+      "signals": 210,
+      "signals_per_entry": 0.0875,
+      "strategy_density_pct": 0.88,
+      "cross_ref_before_pct": 2.38,
+      "cross_ref_after_pct": 9.25,
+      "supports_edges_added": 350,
+      "contradicts_edges_added": 650,
+      "ledger_records_protected": 433,
+      "negative_records_protected": 24,
+      "array_records_protected": 4,
+      "truncated_risk_entries": 23,
+      "convergence_verdict": "CONVERGED_READY_FOR_SYNTHESIS",
+      "risk_flags": [
+        "LOW_STRATEGY_DENSITY (0.88% < 8.0% pass threshold; FAILURE_ANALYSIS \u00a731)",
+        "TRUNCATION_EXPOSURE (23 entries > 400 chars vulnerable to lossy curation; FAILURE_ANALYSIS \u00a741)",
+        "NUMERIC_SIGN_OR_ARRAY_RISK (34 negative-value, 4 multi-value entries; FAILURE_ANALYSIS \u00a7178)",
+        "NON_DRAFT_VERB_RISK (verb='compare'; requires verb-specific checklist & cross-doc steering; FAILURE_ANALYSIS \u00a737/\u00a769)"
+      ]
+    },
+    {
+      "task": "compare-merger-remedies",
+      "task_verb": "compare",
+      "entries": 582,
+      "signals": 230,
+      "signals_per_entry": 0.3952,
+      "strategy_density_pct": 3.78,
+      "cross_ref_before_pct": 5.5,
+      "cross_ref_after_pct": 10.65,
+      "supports_edges_added": 20,
+      "contradicts_edges_added": 118,
+      "ledger_records_protected": 184,
+      "negative_records_protected": 16,
+      "array_records_protected": 2,
+      "truncated_risk_entries": 33,
+      "convergence_verdict": "PROGRESSING_NORMAL",
+      "risk_flags": [
+        "LOW_STRATEGY_DENSITY (3.78% < 8.0% pass threshold; FAILURE_ANALYSIS \u00a731)",
+        "TRUNCATION_EXPOSURE (33 entries > 400 chars vulnerable to lossy curation; FAILURE_ANALYSIS \u00a741)",
+        "NUMERIC_SIGN_OR_ARRAY_RISK (44 negative-value, 2 multi-value entries; FAILURE_ANALYSIS \u00a7178)",
+        "NON_DRAFT_VERB_RISK (verb='compare'; requires verb-specific checklist & cross-doc steering; FAILURE_ANALYSIS \u00a737/\u00a769)"
+      ]
+    },
+    {
+      "task": "draft-safe-agreement",
+      "task_verb": "draft",
+      "entries": 390,
+      "signals": 179,
+      "signals_per_entry": 0.459,
+      "strategy_density_pct": 11.28,
+      "cross_ref_before_pct": 12.05,
+      "cross_ref_after_pct": 21.28,
+      "supports_edges_added": 99,
+      "contradicts_edges_added": 176,
+      "ledger_records_protected": 189,
+      "negative_records_protected": 13,
+      "array_records_protected": 2,
+      "truncated_risk_entries": 49,
+      "convergence_verdict": "PROGRESSING_NORMAL",
+      "risk_flags": [
+        "TRUNCATION_EXPOSURE (49 entries > 400 chars vulnerable to lossy curation; FAILURE_ANALYSIS \u00a741)",
+        "NUMERIC_SIGN_OR_ARRAY_RISK (15 negative-value, 2 multi-value entries; FAILURE_ANALYSIS \u00a7178)"
+      ]
+    },
+    {
+      "task": "extract-lien-and-debt-information",
+      "task_verb": "general",
+      "entries": 538,
+      "signals": 230,
+      "signals_per_entry": 0.4275,
+      "strategy_density_pct": 3.53,
+      "cross_ref_before_pct": 10.59,
+      "cross_ref_after_pct": 14.87,
+      "supports_edges_added": 34,
+      "contradicts_edges_added": 50,
+      "ledger_records_protected": 72,
+      "negative_records_protected": 8,
+      "array_records_protected": 0,
+      "truncated_risk_entries": 47,
+      "convergence_verdict": "PROGRESSING_NORMAL",
+      "risk_flags": [
+        "LOW_STRATEGY_DENSITY (3.53% < 8.0% pass threshold; FAILURE_ANALYSIS \u00a731)",
+        "TRUNCATION_EXPOSURE (47 entries > 400 chars vulnerable to lossy curation; FAILURE_ANALYSIS \u00a741)",
+        "NUMERIC_SIGN_OR_ARRAY_RISK (23 negative-value, 0 multi-value entries; FAILURE_ANALYSIS \u00a7178)"
+      ]
+    },
+    {
+      "task": "extract-transaction-entity-details",
+      "task_verb": "general",
+      "entries": 520,
+      "signals": 233,
+      "signals_per_entry": 0.4481,
+      "strategy_density_pct": 2.5,
+      "cross_ref_before_pct": 6.92,
+      "cross_ref_after_pct": 7.31,
+      "supports_edges_added": 1,
+      "contradicts_edges_added": 8,
+      "ledger_records_protected": 149,
+      "negative_records_protected": 14,
+      "array_records_protected": 0,
+      "truncated_risk_entries": 36,
+      "convergence_verdict": "PROGRESSING_NORMAL",
+      "risk_flags": [
+        "LOW_STRATEGY_DENSITY (2.5% < 8.0% pass threshold; FAILURE_ANALYSIS \u00a731)",
+        "TRUNCATION_EXPOSURE (36 entries > 400 chars vulnerable to lossy curation; FAILURE_ANALYSIS \u00a741)",
+        "NUMERIC_SIGN_OR_ARRAY_RISK (18 negative-value, 0 multi-value entries; FAILURE_ANALYSIS \u00a7178)"
+      ]
+    }
+  ]
+}
